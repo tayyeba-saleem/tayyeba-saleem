@@ -6,7 +6,6 @@ Math researcher-in-training, currently applying to graduate programs in mathemat
 
 <p align="center">
 <a href="https://www.linkedin.com/in/tayyebasaleem01/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:tayyebaasaleem@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.kaggle.com/tayyebasaleem"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
 <a href="https://lablab.ai/u/@TayyebaSaleem"><img src="https://img.shields.io/badge/lablab.ai-6C5CE7?style=for-the-badge&logo=ai&logoColor=white" /></a>
 <a href="https://monkeytype.com/profile/tayyebasaleem"><img src="https://img.shields.io/badge/Monkeytype-E2B714?style=for-the-badge&logo=monkeytype&logoColor=black" /></a>
@@ -74,7 +73,7 @@ Active hackathon builder on [lablab.ai](https://lablab.ai/u/@TayyebaSaleem) — 
 
 ### 📫 Get in touch
 
-- 📧 [tayyebaasaleem@gmail.com](mailto:tayyebaasaleem@gmail.com)
+
 - 💼 [LinkedIn](https://www.linkedin.com/in/tayyebasaleem01/)
 - 📊 [Kaggle](https://www.kaggle.com/tayyebasaleem)
 - 🚀 [lablab.ai](https://lablab.ai/u/@TayyebaSaleem)
